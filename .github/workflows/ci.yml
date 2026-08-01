@@ -9,5 +9,3 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run build
         run: echo "building"
-      - name: Edited directly in GitHub
-        run: echo "this line was added outside ActionsManager"
